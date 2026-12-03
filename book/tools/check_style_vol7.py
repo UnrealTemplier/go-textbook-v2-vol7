@@ -50,7 +50,7 @@ LEGACY_API_RE = re.compile(r"\bio/ioutil\b")
 
 # Допустимые грейдовые метки карточки
 GRADE_BADGE_RE = re.compile(
-    r"\*\*Грейд:\*\*\s*`\[(Junior|Middle|Senior|Staff|Middle/Senior|Senior/Staff|Middle–Staff|Junior–Senior|Junior–Middle|Все грейды)\]`"
+    r"\*\*Грейд:\*\*\s*`\[(Junior|Middle|Senior|Staff|Junior/Middle|Middle/Senior|Senior/Staff|Middle–Staff|Junior–Senior|Junior–Middle|Все грейды)\]`"
 )
 
 # Межтомная отсылка
