@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #fcfaf5; }
+    .frame { fill: none; stroke: #1e293b; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #1e293b; stroke-width: 1.8; }
+    .box-accent { fill: #f0f9ff; stroke: #0369a1; stroke-width: 2; }
+    .box-warm { fill: #fff7ed; stroke: #c2410c; stroke-width: 2; }
+    .box-dark { fill: #f1f5f9; stroke: #334155; stroke-width: 1.8; }
+    .line { fill: none; stroke: #1e293b; stroke-width: 2; }
+    .line-blue { fill: none; stroke: #0369a1; stroke-width: 2.2; }
+    .line-orange { fill: none; stroke: #c2410c; stroke-width: 2.2; }
+    .line-dash { fill: none; stroke: #64748b; stroke-width: 1.6; stroke-dasharray: 6 4; }
+    .h1 { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 18px; font-weight: 700; fill: #0f172a; }
+    .sub { font-family: "Inter", "IBM Plex Sans", sans-serif; font-size: 13px; fill: #334155; }
+    .mono { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13px; fill: #0f172a; }
+    .mono-sm { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 11.5px; fill: #334155; }
+    .mono-bold { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .mono-blue { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13.5px; font-weight: 700; fill: #0369a1; }
+    .mono-orange { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13.5px; font-weight: 700; fill: #c2410c; }
+    .label { font-family: "Inter", "IBM Plex Sans", sans-serif; font-size: 12.5px; fill: #475569; }
+  </style>
+  <rect width="1040" height="460" class="bg"/>
+  <rect x="16" y="16" width="1008" height="428" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1008" height="428" class="frame"/>
+  <rect x="16" y="16" width="1008" height="58" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="16" y="16" width="8" height="58" fill="#0369a1"/>
+  <text x="38" y="42" class="h1">ЗАГОЛОВОК СЛАЙСА В ПАМЯТИ И РАЗДЕЛЯЕМЫЙ БАЗОВЫЙ МАССИВ</text>
+  <text x="38" y="63" class="sub">Почему 24-байтный заголовок копируется по значению, но оба слайса указывают на общие элементы</text>
+
+  <rect x="46" y="106" width="320" height="135" rx="6" class="box-accent"/>
+  <text x="206" y="134" text-anchor="middle" class="mono-blue">СЛАЙС s (24 байта на amd64)</text>
+  <rect x="66" y="150" width="90" height="72" class="box"/>
+  <text x="111" y="178" text-anchor="middle" class="mono-bold">ptr</text>
+  <text x="111" y="200" text-anchor="middle" class="mono-sm">0x1040</text>
+  <rect x="161" y="150" width="90" height="72" class="box"/>
+  <text x="206" y="178" text-anchor="middle" class="mono-bold">len = 2</text>
+  <text x="206" y="200" text-anchor="middle" class="mono-sm">8 байт</text>
+  <rect x="256" y="150" width="90" height="72" class="box"/>
+  <text x="301" y="178" text-anchor="middle" class="mono-bold">cap = 4</text>
+  <text x="301" y="200" text-anchor="middle" class="mono-sm">8 байт</text>
+
+  <rect x="46" y="268" width="320" height="135" rx="6" class="box-warm"/>
+  <text x="206" y="296" text-anchor="middle" class="mono-orange">СЛАЙС sub := s[:2] (копия заголовка)</text>
+  <rect x="66" y="312" width="90" height="72" class="box"/>
+  <text x="111" y="340" text-anchor="middle" class="mono-bold">ptr</text>
+  <text x="111" y="362" text-anchor="middle" class="mono-sm">0x1040</text>
+  <rect x="161" y="312" width="90" height="72" class="box"/>
+  <text x="206" y="340" text-anchor="middle" class="mono-bold">len = 2</text>
+  <text x="206" y="362" text-anchor="middle" class="mono-sm">8 байт</text>
+  <rect x="256" y="312" width="90" height="72" class="box"/>
+  <text x="301" y="340" text-anchor="middle" class="mono-bold">cap = 4</text>
+  <text x="301" y="362" text-anchor="middle" class="mono-sm">тот же!</text>
+
+  <line x1="366" y1="186" x2="462" y2="215" class="line-blue" marker-end="url(#arrowBlue)"/>
+  <line x1="366" y1="348" x2="462" y2="245" class="line-orange" marker-end="url(#arrowOrange)"/>
+
+  <rect x="466" y="118" width="530" height="205" rx="6" class="box"/>
+  <text x="731" y="148" text-anchor="middle" class="mono-bold">БАЗОВЫЙ МАССИВ В ПАМЯТИ [4]string (адрес 0x1040)</text>
+  <rect x="492" y="176" width="115" height="106" class="box-accent"/>
+  <text x="549" y="214" text-anchor="middle" class="mono-bold">[0] "go"</text>
+  <text x="549" y="242" text-anchor="middle" class="mono-sm">len &lt; cap</text>
+  <rect x="615" y="176" width="115" height="106" class="box-accent"/>
+  <text x="672" y="214" text-anchor="middle" class="mono-bold">[1] "http"</text>
+  <text x="672" y="242" text-anchor="middle" class="mono-sm">общий!</text>
+  <rect x="738" y="176" width="115" height="106" class="box-dark"/>
+  <text x="795" y="214" text-anchor="middle" class="mono">[2] резерв</text>
+  <text x="795" y="242" text-anchor="middle" class="mono-sm">append(sub)</text>
+  <text x="795" y="262" text-anchor="middle" class="mono-orange">пишет сюда!</text>
+  <rect x="861" y="176" width="115" height="106" class="box-dark"/>
+  <text x="918" y="214" text-anchor="middle" class="mono">[3] резерв</text>
+  <text x="918" y="242" text-anchor="middle" class="mono-sm">пока пусто</text>
+
+  <rect x="466" y="340" width="530" height="84" rx="6" class="box-warm"/>
+  <text x="731" y="370" text-anchor="middle" class="mono-orange">ПРАВИЛО БЕЗОПАСНОСТИ: s = append(s, x) + a[low:high:high]</text>
+  <text x="731" y="396" text-anchor="middle" class="label">Трёхиндексный срез ограничивает cap, заставляя append выделить новый массив</text>
+
+</svg>

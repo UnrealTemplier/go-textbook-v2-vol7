@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <pattern id="minorGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e2e8f0" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="majorGrid" width="125" height="125" patternUnits="userSpaceOnUse">
+      <rect width="125" height="125" fill="url(#minorGrid)"/>
+      <path d="M 125 0 L 0 0 0 125" fill="none" stroke="#cbd5e1" stroke-width="1.4"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #fcfaf5; }
+    .frame { fill: none; stroke: #1e293b; stroke-width: 2.5; }
+    .inner-frame { fill: none; stroke: #475569; stroke-width: 1; }
+    .box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; }
+    .box-accent { fill: #f0f9ff; stroke: #0369a1; stroke-width: 2.2; }
+    .box-warm { fill: #fff7ed; stroke: #c2410c; stroke-width: 2.2; }
+    .box-dark { fill: #f1f5f9; stroke: #334155; stroke-width: 2; }
+    .line { fill: none; stroke: #1e293b; stroke-width: 2.2; }
+    .line-blue { fill: none; stroke: #0369a1; stroke-width: 2.4; }
+    .line-orange { fill: none; stroke: #c2410c; stroke-width: 2.4; }
+    .line-dash { fill: none; stroke: #64748b; stroke-width: 1.6; stroke-dasharray: 6 4; }
+    .title { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 22px; font-weight: 700; fill: #0f172a; }
+    .sub { font-family: "Inter", "IBM Plex Sans", sans-serif; font-size: 14.5px; fill: #334155; }
+    .mono { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 14px; fill: #0f172a; }
+    .mono-bold { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 15px; font-weight: 700; fill: #0f172a; }
+    .mono-blue { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 14px; font-weight: 700; fill: #0369a1; }
+    .mono-orange { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 14px; font-weight: 700; fill: #c2410c; }
+    .label { font-family: "Inter", "IBM Plex Sans", sans-serif; font-size: 13px; fill: #475569; }
+    .stamp { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 11px; fill: #475569; letter-spacing: 0.5px; }
+  </style>
+  <rect width="1200" height="675" class="bg"/>
+  <rect x="25" y="25" width="1150" height="625" fill="url(#majorGrid)"/>
+  <rect x="25" y="25" width="1150" height="625" class="frame"/>
+  <rect x="31" y="31" width="1138" height="613" class="inner-frame"/>
+
+  <rect x="60" y="135" width="335" height="235" rx="6" class="box-accent"/>
+  <text x="227" y="166" text-anchor="middle" class="mono-blue">1. ВОРОНКА ОТБОРА</text>
+  <rect x="85" y="186" width="285" height="40" class="box"/>
+  <text x="227" y="211" text-anchor="middle" class="mono-bold">HR-скрининг → Техсекция</text>
+  <line x1="227" y1="226" x2="227" y2="246" class="line-blue" marker-end="url(#arrowBlue)"/>
+  <rect x="85" y="248" width="285" height="40" class="box-dark"/>
+  <text x="227" y="273" text-anchor="middle" class="mono-bold">Лайвкодинг / System Design</text>
+  <line x1="227" y1="288" x2="227" y2="308" class="line-orange" marker-end="url(#arrowOrange)"/>
+  <rect x="85" y="310" width="285" height="40" class="box-warm"/>
+  <text x="227" y="335" text-anchor="middle" class="mono-orange">Bar-Raiser / Оффер</text>
+
+  <rect x="430" y="135" width="340" height="235" rx="6" class="box"/>
+  <text x="600" y="166" text-anchor="middle" class="mono-blue">2. ФОРМУЛА ОТВЕТА</text>
+  <rect x="455" y="188" width="290" height="68" class="box-accent"/>
+  <text x="600" y="215" text-anchor="middle" class="mono-blue">Short Answer (30–60 сек)</text>
+  <text x="600" y="237" text-anchor="middle" class="label">Суть + инвариант + цена решения</text>
+  <line x1="600" y1="256" x2="600" y2="278" class="line-blue" marker-end="url(#arrowBlue)"/>
+  <rect x="455" y="280" width="290" height="68" class="box-dark"/>
+  <text x="600" y="307" text-anchor="middle" class="mono-bold">Точка контроля → Deep Dive</text>
+  <text x="600" y="329" text-anchor="middle" class="label">Высокая плотность сигнала</text>
+
+  <rect x="805" y="135" width="335" height="235" rx="6" class="box-warm"/>
+  <text x="972" y="166" text-anchor="middle" class="mono-orange">3. РУБРИКИ ОЦЕНКИ</text>
+  <rect x="830" y="188" width="285" height="44" class="box-accent"/>
+  <text x="972" y="215" text-anchor="middle" class="mono-blue">Strong Hire · Проактивный анализ</text>
+  <rect x="830" y="244" width="285" height="44" class="box"/>
+  <text x="972" y="271" text-anchor="middle" class="mono-bold">Hire · Уверенная база грейда</text>
+  <rect x="830" y="300" width="285" height="44" class="box-dark"/>
+  <text x="972" y="327" text-anchor="middle" class="mono-orange">No Hire · Блеф и слепые гонки</text>
+
+  <rect x="60" y="395" width="1080" height="165" rx="6" class="box"/>
+  <text x="600" y="426" text-anchor="middle" class="mono-bold">МАТРИЦА ГРЕЙДОВ: МАСШТАБ ПОСЛЕДСТВИЙ И АВТОНОМИИ</text>
+  <rect x="85" y="448" width="240" height="84" class="box-dark"/>
+  <text x="205" y="476" text-anchor="middle" class="mono-bold">Junior</text>
+  <text x="205" y="500" text-anchor="middle" class="label">Синтаксис, база stdlib, HTTP, SQL</text>
+  <line x1="325" y1="490" x2="352" y2="490" class="line" marker-end="url(#arrow)"/>
+  <rect x="355" y="448" width="240" height="84" class="box-accent"/>
+  <text x="475" y="476" text-anchor="middle" class="mono-blue">Middle</text>
+  <text x="475" y="500" text-anchor="middle" class="label">Типы, память, БД, брокеры</text>
+  <line x1="595" y1="490" x2="622" y2="490" class="line-blue" marker-end="url(#arrowBlue)"/>
+  <rect x="625" y="448" width="240" height="84" class="box-warm"/>
+  <text x="745" y="476" text-anchor="middle" class="mono-orange">Senior</text>
+  <text x="745" y="500" text-anchor="middle" class="label">GMP, GC, pprof, System Design</text>
+  <line x1="865" y1="490" x2="892" y2="490" class="line-orange" marker-end="url(#arrowOrange)"/>
+  <rect x="895" y="448" width="220" height="84" class="box"/>
+  <text x="1005" y="476" text-anchor="middle" class="mono-bold">Staff</text>
+  <text x="1005" y="500" text-anchor="middle" class="label">1M RPS, Zero-GC, FinOps, TLA+</text>
+
+  <rect x="31" y="31" width="1138" height="68" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="31" y="31" width="135" height="68" fill="#0369a1"/>
+  <text x="98" y="72" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700" fill="#ffffff">MOD 01</text>
+  <text x="188" y="61" class="title">СТРАТЕГИЯ И АНАТОМИЯ СОБЕСЕДОВАНИЙ</text>
+  <text x="188" y="84" class="sub">6 карточек: воронка найма, матрица Junior→Staff, Short Answer + Deep Dive, рубрики и план подготовки</text>
+
+  <rect x="745" y="592" width="424" height="52" fill="#f8fafc" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="900" y1="592" x2="900" y2="644" stroke="#475569" stroke-width="1"/>
+  <line x1="1055" y1="592" x2="1055" y2="644" stroke="#475569" stroke-width="1"/>
+  <text x="822" y="613" text-anchor="middle" class="stamp">GO-TEXTBOOK-V2</text>
+  <text x="822" y="632" text-anchor="middle" class="mono-blue">VOL.7 · GO 1.25–1.27</text>
+  <text x="977" y="613" text-anchor="middle" class="stamp">ЛИСТ / ЧЕРТЁЖ</text>
+  <text x="977" y="632" text-anchor="middle" class="mono">MOD 01</text>
+  <text x="1112" y="613" text-anchor="middle" class="stamp">МАСШТАБ</text>
+  <text x="1112" y="632" text-anchor="middle" class="mono">1 : 1</text>
+</svg>

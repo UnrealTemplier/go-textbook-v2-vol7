@@ -1,0 +1,15 @@
+["cover-module-09-livecoding.svg"]
+# Инженерная обложка MOD 09 Тома 7
+caption = "Инженерная карта Модуля 9: десять эталонных задач лайвкодинга, проверенных под go test -race"
+alt = "Инженерный чертёж Модуля 9: задачи лайвкодинга на Go 1.27 с защитой граничных случаев и гонок"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["livecoding-patterns-map.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Сводная карта 10 задач лайвкодинга с ключевыми примитивами Go и типичными багами-ловушками"
+alt = "Карта типовых задач лайвкодинга на Go: Worker Pool, Rate Limiter, LRU, Pub/Sub, Consistent Hash, Retry, CSV"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

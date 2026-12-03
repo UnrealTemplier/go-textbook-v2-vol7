@@ -1,0 +1,23 @@
+["cover-module-03-junior-backend.svg"]
+# Инженерная обложка MOD 03 Тома 7
+caption = "Инженерная карта Модуля 3: конкурентность на базе горутин и каналов, HTTP-сервер, database/sql и Linux"
+alt = "Инженерный чертёж Модуля 3: горутины и -race, аксиомы каналов, ServeMux 1.22+ и жизненный цикл database/sql"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["goroutine-vs-os-thread-stack.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Сравнение стартового стека, стоимости переключения и планирования горутин (2 КБ) и потоков ОС (1–8 МБ)"
+alt = "Сравнение потока ОС со стеком 1-8 МБ и горутины со стартовым стеком 2 КБ и M:N мультиплексированием"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["channel-states-matrix.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Полная матрица поведения операций send, receive и close в зависимости от состояния канала Go"
+alt = "Таблица аксиом каналов: nil, открытый и закрытый канал при отправке, чтении и закрытии"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

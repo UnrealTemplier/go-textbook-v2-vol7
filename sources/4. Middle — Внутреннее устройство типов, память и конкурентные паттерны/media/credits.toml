@@ -1,0 +1,39 @@
+["cover-module-04-middle-internals.svg"]
+# Инженерная обложка MOD 04 Тома 7
+caption = "Инженерная карта Модуля 4: представление типов в памяти, анализ побега и промышленные паттерны конкурентности"
+alt = "Инженерный чертёж Модуля 4: рост cap (Go 1.18+), Swiss Tables (1.24+), hchan, утечки и singleflight"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["swiss-tables-vs-hmap.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Сравнение классической карты Go (hmap с overflow-бакетами) и Swiss Tables в Go 1.24+ (открытая адресация и контрольные байты)"
+alt = "Сравнение архитектуры hmap до Go 1.23 и Swiss Tables в Go 1.24+"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["escape-analysis-stack-heap.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Схема принятия решения анализом побега: размещение на стеке горутины или побег в кучу (heap)"
+alt = "Схема работы Escape Analysis: четыре частые причины побега переменной в кучу"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["struct-alignment-padding.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Сравнение неоптимальной (24 байта) и выровненной (16 байт) раскладки полей структуры в памяти amd64"
+alt = "Диаграмма байтовых сдвигов полей struct {bool, int64, bool} (24B) и {int64, bool, bool} (16B)"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["hchan-internal-structure.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Архитектура структуры runtime.hchan: кольцевой буфер, индексы sendx/recvx, очереди sudog и мьютекс"
+alt = "Схема структуры runtime.hchan: кольцевой буфер buf, sendq, recvq и мьютекс lock"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

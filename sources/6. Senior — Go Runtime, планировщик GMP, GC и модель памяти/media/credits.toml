@@ -1,0 +1,39 @@
+["cover-module-06-senior-runtime.svg"]
+# Инженерная обложка MOD 06 Тома 7
+caption = "Инженерная карта Модуля 6: архитектура рантайма Go, модель памяти, профилирование и ядро Linux"
+alt = "Инженерный чертёж Модуля 6: планировщик GMP, аллокатор mcache/mheap, Tri-color GC, atomic и epoll"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["gmp-scheduler-work-stealing.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Архитектура планировщика GMP: локальные очереди P (LRQ), глобальная очередь GRQ, кража работы и отдача P при syscall"
+alt = "Диаграмма планировщика GMP с G, M, P, локальными очередями, GRQ и sysmon"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["tricolor-gc-write-barrier.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Триколорная разметка (White, Grey, Black), Hybrid Write Barrier и формула цели кучи GOGC/GOMEMLIMIT"
+alt = "Схема триколорной разметки GC Go, Hybrid Write Barrier и формулы порога кучи"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["go-allocator-mcache-mheap.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Трёхуровневый аллокатор памяти Go: lock-free mcache у каждого P, mcentral по классам размеров и общий mheap"
+alt = "Схема аллокатора Go: tiny/small через mcache, mcentral и large > 32 КБ напрямую в mheap"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["happens-before-and-epoll.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Граф отношения happens-before для каналов/sync.Once/WaitGroup и цикл работы epoll Edge-Triggered в Go Netpoller"
+alt = "Схема гарантий happens-before в Go Memory Model и механизма epoll Edge-Triggered"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

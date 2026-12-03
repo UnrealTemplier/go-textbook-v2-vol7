@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0369a1"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#c2410c"/>
+    </marker>
+  </defs>
+  <style>
+    .bg { fill: #fcfaf5; }
+    .frame { fill: none; stroke: #1e293b; stroke-width: 2; }
+    .box { fill: #ffffff; stroke: #1e293b; stroke-width: 1.8; }
+    .box-accent { fill: #f0f9ff; stroke: #0369a1; stroke-width: 2; }
+    .box-warm { fill: #fff7ed; stroke: #c2410c; stroke-width: 2; }
+    .box-dark { fill: #f1f5f9; stroke: #334155; stroke-width: 1.8; }
+    .line { fill: none; stroke: #1e293b; stroke-width: 2; }
+    .line-blue { fill: none; stroke: #0369a1; stroke-width: 2.2; }
+    .line-orange { fill: none; stroke: #c2410c; stroke-width: 2.2; }
+    .line-dash { fill: none; stroke: #64748b; stroke-width: 1.6; stroke-dasharray: 6 4; }
+    .h1 { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 18px; font-weight: 700; fill: #0f172a; }
+    .sub { font-family: "Inter", "IBM Plex Sans", sans-serif; font-size: 13px; fill: #334155; }
+    .mono { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13px; fill: #0f172a; }
+    .mono-sm { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 11.5px; fill: #334155; }
+    .mono-bold { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+    .mono-blue { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13.5px; font-weight: 700; fill: #0369a1; }
+    .mono-orange { font-family: "JetBrains Mono", "Fira Code", monospace; font-size: 13.5px; font-weight: 700; fill: #c2410c; }
+    .label { font-family: "Inter", "IBM Plex Sans", sans-serif; font-size: 12.5px; fill: #475569; }
+  </style>
+  <rect width="1040" height="460" class="bg"/>
+  <rect x="16" y="16" width="1008" height="428" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1008" height="428" class="frame"/>
+  <rect x="16" y="16" width="1008" height="58" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="16" y="16" width="8" height="58" fill="#0369a1"/>
+  <text x="38" y="42" class="h1">GREEN TEA GC (1.26+) И FLIGHTRECORDER / GOROUTINELEAK (1.25–1.27)</text>
+  <text x="38" y="63" class="sub">Ускорение разметки по спанам памяти и хирургическая наблюдаемость в продакшене</text>
+
+  <rect x="48" y="102" width="450" height="232" rx="6" class="box-accent"/>
+  <text x="273" y="132" text-anchor="middle" class="mono-blue">GREEN TEA GC (SPAWN-BATCH MARKING)</text>
+  <rect x="72" y="152" width="402" height="58" class="box"/>
+  <text x="273" y="176" text-anchor="middle" class="mono-bold">1. Встречен указатель → бит в marks</text>
+  <text x="273" y="196" text-anchor="middle" class="label">8-КБ спан добавляется в FIFO-очередь спанов</text>
+  <line x1="273" y1="210" x2="273" y2="236" class="line-blue" marker-end="url(#arrowBlue)"/>
+  <rect x="72" y="238" width="402" height="76" class="box-dark"/>
+  <text x="273" y="264" text-anchor="middle" class="mono-bold">2. Воркер берёт весь спан целиком</text>
+  <text x="273" y="286" text-anchor="middle" class="label">Разница (marks XOR scans) → линейный обход</text>
+  <text x="273" y="304" text-anchor="middle" class="mono-sm">Выше L1/L2 locality, меньше cache misses</text>
+
+  <rect x="526" y="102" width="466" height="232" rx="6" class="box-warm"/>
+  <text x="759" y="132" text-anchor="middle" class="mono-orange">FLIGHTRECORDER + GOROUTINELEAK</text>
+  <rect x="550" y="152" width="418" height="74" class="box"/>
+  <text x="759" y="178" text-anchor="middle" class="mono-bold">runtime/trace.FlightRecorder (Go 1.25+)</text>
+  <text x="759" y="200" text-anchor="middle" class="label">Кольцевой буфер в RAM (MinAge + MaxBytes)</text>
+  <text x="759" y="218" text-anchor="middle" class="mono-sm">WriteTo(file) срабатывает только при сбое SLA</text>
+  <rect x="550" y="238" width="418" height="76" class="box-dark"/>
+  <text x="759" y="266" text-anchor="middle" class="mono-bold">pprof.Lookup("goroutineleak") (Go 1.27)</text>
+  <text x="759" y="288" text-anchor="middle" class="label">Показывает только заблокированные горутины,</text>
+  <text x="759" y="306" text-anchor="middle" class="label">чьи каналы недостижимы от корней GC</text>
+
+  <rect x="48" y="352" width="944" height="72" rx="6" class="box"/>
+  <text x="520" y="382" text-anchor="middle" class="mono-bold">ИТОГ ДЛЯ ПРОДАКШЕНА GO 1.27</text>
+  <text x="520" y="406" text-anchor="middle" class="sub">Дешевле разметка GC + специализированный malloc + посмертный снимок спайка p99 без гигабайтных трейсов на диске</text>
+
+</svg>

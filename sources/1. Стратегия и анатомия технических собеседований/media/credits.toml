@@ -1,0 +1,23 @@
+["cover-module-01-strategy.svg"]
+# Инженерная обложка MOD 01 Тома 7
+caption = "Инженерная карта Модуля 1: этапы отбора, рубрики оценки и траектория ответа кандидата"
+alt = "Инженерный чертёж Модуля 1: воронка собеседования от скрининга до Bar-Raiser и формула ответа"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["interview-funnel-and-grades.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Воронка этапов Go-интервью и рост цены архитектурного решения от Junior к Staff"
+alt = "Схема воронки этапов собеседования и матрицы последствий Junior, Middle, Senior и Staff"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["short-answer-deep-dive-curve.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Двухфазная схема ответа кандидата: 45-секундный Short Answer с точкой контроля перед Deep Dive"
+alt = "Временная схема ответа кандидата: 0-45с короткий ответ, 45-60с точка контроля, далее Deep Dive"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

@@ -1,0 +1,15 @@
+["cover-module-10-staff-leadership.svg"]
+# Инженерная обложка MOD 10 Тома 7
+caption = "Инженерная карта Модуля 10: архитектура уровня Staff, поведенческое интервью STAR и финальная сверка"
+alt = "Инженерный чертёж Модуля 10: 1M RPS, Zero-Downtime миграции, STAR-структура и чеклист перед интервью"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["tail-latency-1m-rps-and-zdm.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Декомпозиция хвоста задержек p99 (от 100 к 10 мс) и 4 шага безопасной миграции Expand-and-Contract"
+alt = "Схема снижения p99 latency и пошагового паттерна Expand-and-Contract для Zero-Downtime миграций"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

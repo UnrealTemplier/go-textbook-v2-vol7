@@ -1,0 +1,31 @@
+["cover-module-07-senior-sysdesign.svg"]
+# Инженерная обложка MOD 07 Тома 7
+caption = "Инженерная карта Модуля 7: методика проектирования распределённых систем и высоконагруженные кейсы"
+alt = "Инженерный чертёж Модуля 7: балансировка, кэширование, Raft и fencing tokens, Saga и платёжный шлюз"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["highload-system-design-blueprint.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Эталонная архитектура Highload-системы: CDN, L4/L7 балансировка, кэш с singleflight, шардирование БД и брокер"
+alt = "Архитектурная схема Highload-системы от CDN и API Gateway до Redis, шардов БД и Kafka"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["rate-limiting-algorithms-compare.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Сравнение 4 алгоритмов Rate Limiting: Fixed Window, Sliding Window Counter, Token Bucket и Leaky Bucket"
+alt = "Графическое сравнение алгоритмов Rate Limiting и двойного всплеска Fixed Window на границе минуты"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["saga-vs-2pc-and-fencing.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Сравнение блокирующего 2PC с асинхронной Saga и схема защиты хранилища через Fencing Tokens при паузе GC"
+alt = "Схема Saga с компенсациями против 2PC и защита от зомби-процесса с помощью Fencing Token"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

@@ -1,0 +1,39 @@
+["cover-module-05-middle-backend.svg"]
+# Инженерная обложка MOD 05 Тома 7
+caption = "Инженерная карта Модуля 5: сетевой транспорт, PostgreSQL под капотом, очереди сообщений и безопасность API"
+alt = "Инженерный чертёж Модуля 5: Keep-Alive, изоляция MVCC, партиции Kafka, Transactional Outbox и OAuth2/mTLS"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["http-transport-pool-and-h2.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Жизненный цикл соединения в http.Transport: пул idle-сокетов, MaxIdleConnsPerHost и утечки при незакрытом Body"
+alt = "Схема пула соединений http.Transport и возврата Keep-Alive сокета после Body.Close"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["mvcc-isolation-anomalies.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Схема версий строк (xmin/xmax) в PostgreSQL MVCC и матрица допускаемых аномалий на 4 уровнях изоляции"
+alt = "Схема MVCC с xmin/xmax и таблица аномалий Dirty Read, Non-Repeatable Read, Phantom и Write Skew"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["kafka-partitions-and-outbox.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Схема записи через Transactional Outbox в партиционированный топик Kafka и чтение Consumer Group"
+alt = "Схема Transactional Outbox (PostgreSQL + Relay) и распределения партиций Kafka по консьюмерам"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["oauth2-pkce-and-mtls.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Схема защиты трафика: внешний контур OAuth2 Authorization Code + PKCE и внутренний mesh на mTLS"
+alt = "Схема аутентификации клиента по OAuth2/PKCE/JWT и межсервисного mTLS"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

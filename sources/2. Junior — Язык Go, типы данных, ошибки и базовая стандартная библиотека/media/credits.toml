@@ -1,0 +1,31 @@
+["cover-module-02-junior-go.svg"]
+# Инженерная обложка MOD 02 Тома 7
+caption = "Инженерная карта Модуля 2: фундаментальные типы Go, семантика значений, интерфейсы и обработка ошибок"
+alt = "Инженерный чертёж Модуля 2: заголовок слайса, интерфейс (type, data), цепочка ошибок %w и defer/recover"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["slice-header-and-array.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Устройство слайса в Go: 24-байтный заголовок {ptr, len, cap} и общий базовый массив"
+alt = "Схема заголовка слайса {ptr, len, cap} и двух слайсов поверх одного базового массива"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["interface-typed-nil-trap.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Внутренняя пара (type, data) в интерфейсе error: чистый nil против типизированного *CustomError(nil)"
+alt = "Сравнение чистого nil-интерфейса (nil, nil) и типизированного nil (*CustomError, nil)"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["error-wrapping-chain.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Дерево обёрнутых ошибок (%w и errors.Join) и его обход функциями errors.Is и errors.AsType"
+alt = "Диаграмма цепочки обёрнутых ошибок через %w и поиска по дереву через errors.Is и errors.AsType"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true

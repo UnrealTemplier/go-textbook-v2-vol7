@@ -1,0 +1,23 @@
+["cover-module-08-go-evolution.svg"]
+# Инженерная обложка MOD 08 Тома 7
+caption = "Инженерная карта Модуля 8: хронология ключевых возможностей языка, рантайма и stdlib от Go 1.23 до Go 1.27"
+alt = "Инженерный чертёж Модуля 8: возможности Go 1.24, 1.25, 1.26 и 1.27 для технических интервью"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["synctest-virtual-clock-bubble.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Модель изолированного пузыря testing/synctest: критерий durably blocked и скачок виртуальных часов"
+alt = "Схема работы пузыря testing/synctest, условий durably blocked и продвижения виртуального времени"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
+
+["greentea-gc-and-flight-recorder.svg"]
+# Техническая SVG-схема Тома 7 (1040×460)
+caption = "Механика Green Tea GC (FIFO-очередь спанов и биты marks/scans) и кольцевой буфер runtime/trace.FlightRecorder"
+alt = "Схема работы Green Tea GC по 8-КБ спанам и кольцевого буфера FlightRecorder"
+author = "Серия go-textbook-v2"
+license = "own"
+invert_dark = true
