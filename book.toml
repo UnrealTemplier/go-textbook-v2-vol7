@@ -14,6 +14,16 @@ canonical_replacements = [
   ["CI_CD", "CI/CD"],
   ["TCP_IP", "TCP/IP"],
   ["I_O", "I/O"],
+  ["HTTP_2", "HTTP/2"],
+  ["HTTP_3", "HTTP/3"],
+  ["OAuth2_OIDC", "OAuth2/OIDC"],
+  ["Zero_GC", "Zero-GC"],
+  ["gRPC_REST", "gRPC/REST"],
+  ["Fan_In", "Fan-In"],
+  ["Fan_Out", "Fan-Out"],
+  ["Rate_Limiter", "Rate Limiter"],
+  ["Pub_Sub", "Pub/Sub"],
+  ["SLA_SLO_SLI", "SLA/SLO/SLI"],
   ["net_http_httptest", "net/http/httptest"],
   ["net_http_pprof", "net/http/pprof"],
   ["net_http", "net/http"],
@@ -24,8 +34,14 @@ canonical_replacements = [
   ["sync_atomic", "sync/atomic"],
   ["sync_pool", "sync.Pool"],
   ["sync_map", "sync.Map"],
+  ["encoding_json_v2", "encoding/json/v2"],
   ["encoding_json", "encoding/json"],
   ["database_sql", "database/sql"],
+  ["testing_synctest", "testing/synctest"],
+  ["runtime_trace", "runtime/trace"],
+  ["runtime_metrics", "runtime/metrics"],
+  ["crypto_hpke", "crypto/hpke"],
+  ["crypto_mldsa", "crypto/mldsa"],
   ["os_exec", "os/exec"],
 ]
 
@@ -94,7 +110,7 @@ stats = [
   { value = "100%", label = "Offline &amp; file:///" },
 ]
 catalog_title_html = "Содержание тома"
-catalog_sub_html = "Строго линейный маршрут обучения: проходите разделы по порядку от начала до конца"
+catalog_sub_html = "Маршрут по грейдам Junior → Middle → Senior → Staff: от базы Go и БД до рантайма, System Design, Go 1.24–1.27 и лайвкодинга"
 roadmap_title_html = "Карта всей серии go-textbook-v2 (7 линейных томов)"
 roadmap_steps = [
   { badge = "Том 1", title_html = "Go и первый бэкенд", text_html = "Пролог Петцольда, Go с нуля, stdlib, базовая конкурентность, лёгкий CS/DSA и первый HTTP-сервис на JSON/файлах." },
