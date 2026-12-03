@@ -8,7 +8,7 @@
 ---
 
 ## 1. Паспорт тома и источники правды
-* **Current project version:** `0.1.0`
+* **Current project version:** `0.9.0`
 * **Том серии:** Том 7. Атлас технических собеседований по Go и Backend (`go-textbook-v2-vol7`)
 * **Входные требования:** Рекомендуется после прохождения Томов 1–6 как инструмент систематизации и повторения перед интервью.
 * **Целевая версия Go:** `Go 1.25–1.27` (`go 1.27` в `project/go.mod`)
@@ -49,6 +49,8 @@
 
 ## 3. Команды сборки и проверки
 ```bash
+python3 book/tools/check_style_vol7.py sources
+python3 book/tools/verify_go_snippets.py sources
 python3 -m engine.build --all --strict
 python3 -m engine.audit --strict --no-mermaid-runtime
 ```
