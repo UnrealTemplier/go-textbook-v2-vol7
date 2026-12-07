@@ -19,6 +19,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.27"
+
       - name: Setup Python
         uses: actions/setup-python@v6
         with:
@@ -26,6 +31,11 @@ jobs:
 
       - name: Install build dependency
         run: pip install -r requirements.txt
+
+      - name: Lint style and Go snippets
+        run: |
+          python book/tools/check_style_vol7.py sources
+          python book/tools/verify_go_snippets.py sources
 
       - name: Build
         run: python -m engine.build --all --strict
